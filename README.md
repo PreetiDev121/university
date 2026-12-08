@@ -115,6 +115,24 @@ Sample log lines:
 {"timestamp":"2026-12-07T16:05:11+00:00","page_url":"/programmes/undergraduate/","payload":{"type":"click","event":"link","link":{"label":"filter-undergraduate"},"content_data":{"sectionName":"programme-listing","uiComponent":"componentLink"}}}
 ```
 
+Sample tracked events: 
+{"timestamp":"2026-12-07T16:02:34+00:00","page_url":"\/programmes\/","payload":{"type":"click","event":"link","link":{"label":"home-logo"},"content_data":{"sectionName":"global-header","uiComponent":"componentLink"}}}
+{"timestamp":"2026-12-07T16:05:11+00:00","page_url":"\/programmes\/undergraduate\/","payload":{"type":"click","event":"link","link":{"label":"filter-undergraduate"},"content_data":{"sectionName":"programme-listing","uiComponent":"componentLink"}}}
+{"timestamp":"2026-12-07T16:08:28+00:00","page_url":"\/","payload":{"type":"click","event":"button","button":{"label":"open-enquiry-form"},"content_data":{"sectionName":"home-hero","uiComponent":"componentButton"}}}
+{"timestamp":"2026-12-07T16:08:34+00:00","page_url":"\/","payload":{"type":"click","event":"button","button":{"label":"close-enquiry-form"},"content_data":{"sectionName":"programme-overview","uiComponent":"componentButton"}}}
+{"timestamp":"2026-12-07T16:08:35+00:00","page_url":"\/","payload":{"type":"click","event":"link","link":{"label":"hero-explore-programmes"},"content_data":{"sectionName":"home-hero","uiComponent":"componentLink"}}}
+{"timestamp":"2026-12-07T16:12:08+00:00","page_url":"\/","payload":{"type":"click","event":"link","link":{"label":"footer-undergraduate"},"content_data":{"sectionName":"global-footer","uiComponent":"componentLink"}}}
+{"timestamp":"2026-12-07T16:12:09+00:00","page_url":"\/","payload":{"type":"click","event":"link","link":{"label":"footer-postgraduate"},"content_data":{"sectionName":"global-footer","uiComponent":"componentLink"}}}
+{"timestamp":"2026-12-07T16:12:17+00:00","page_url":"\/programmes\/postgraduate\/","payload":{"type":"click","event":"link","link":{"label":"filter-postgraduate"},"content_data":{"sectionName":"programme-listing","uiComponent":"componentLink"}}}
+{"timestamp":"2026-12-07T16:12:19+00:00","page_url":"\/programmes\/","payload":{"type":"click","event":"link","link":{"label":"filter-all"},"content_data":{"sectionName":"programme-listing","uiComponent":"componentLink"}}}
+{"timestamp":"2026-12-07T16:12:30+00:00","page_url":"\/programmes\/","payload":{"type":"click","event":"link","link":{"label":"filter-all"},"content_data":{"sectionName":"programme-listing","uiComponent":"componentLink"}}}
+{"timestamp":"2026-12-07T16:12:31+00:00","page_url":"\/programmes\/undergraduate\/","payload":{"type":"click","event":"link","link":{"label":"filter-undergraduate"},"content_data":{"sectionName":"programme-listing","uiComponent":"componentLink"}}}
+{"timestamp":"2026-12-07T16:12:31+00:00","page_url":"\/programmes\/postgraduate\/","payload":{"type":"click","event":"link","link":{"label":"filter-postgraduate"},"content_data":{"sectionName":"programme-listing","uiComponent":"componentLink"}}}
+{"timestamp":"2026-12-07T16:12:47+00:00","page_url":"\/programmes\/","payload":{"type":"click","event":"link","link":{"label":"ba-business-management"},"content_data":{"sectionName":"programme-listing","uiComponent":"componentCard"}}}
+{"timestamp":"2026-12-07T16:12:57+00:00","page_url":"\/programmes\/ba-business-management\/","payload":{"type":"click","event":"link","link":{"label":"apply-now"},"content_data":{"sectionName":"programme-overview","uiComponent":"componentLink"}}}
+
+
+
 ## Git workflow
 
 Branches should be promoted as:
@@ -123,6 +141,12 @@ Branches should be promoted as:
 
 The local repository was initialized with `main`, `uat`, and `dev`. Feature work was
 kept on `feature/*` branches rather than committed directly to protected branches.
+
+PR workflow 
+PR	              Base	   Compare
+Feature → Dev	    dev	     feature/programs
+Dev → UAT	        uat	     dev
+UAT → Main	      main	   uat
 
 ## Plan vs Actual
 
@@ -137,3 +161,4 @@ responsive interpretation was used for the six requested screens and interaction
 - `university-programs.xml`
 - Theme source and committed `build/`
 - Database export (if available in the repository as `university-programs.sql`)
+
