@@ -1,0 +1,11 @@
+{
+  "name": "university-programs-theme",
+  "private": true,
+  "scripts": {
+    "build": "wp-scripts build src/admin/program-meta.js --output-path=build",
+    "start": "wp-scripts start src/admin/program-meta.js --output-path=build"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^30.20.0"
+  }
+}
