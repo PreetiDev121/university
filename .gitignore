@@ -6,7 +6,7 @@ build.log
 *.log
 web/wp-config.php
 web/.htaccess
-web/wp-content/uploads/
+web/wp-content/uploads/logs
 web/wp-content/cache/
 .ddev/
 web/wp-admin/
